@@ -2,3 +2,4 @@
 <p align="center">UNDER CONSTRUCTION AGAIN</p>
 <p align="center">the state of olisiala</p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=jude5bellingham&color=3f211c&label=deers"/> </p>
+<B>DOING A MEGA URL CHANGE!!! NOT PERSONAL IM JUST LIKE DIS!!!</B>
