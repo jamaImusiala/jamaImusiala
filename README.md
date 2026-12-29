@@ -1,5 +1,5 @@
-<p align="right">
-<img align="right" src="https://i.pinimg.com/736x/ac/a0/37/aca03752281fdf81f1835c5d68beed03.jpg" height="400"/></p>
+<img align="right" src="https://files.catbox.moe/srcn4p.png" height="400"/>
+<p align="center"><img src="https://64.media.tumblr.com/ab55f280e762b9b1e8037e492924db67/625c4b0d8862e034-f1/s2048x3072/7d7b51ed21707cfa1065e82abb9d2dd2bf0c5b25.png" height="75"/></p>
 <p align="center"> <p align="center">$${\textsf{\color{#9c5696} jams }} or{\textsf{\color{#7da02b} ignacio}} . {\textsf{\color{#9c5696} he/him}} . {\textsf{\color{#c7d9ca} 6teen}}$$</p>
 <p align="center"><a href="https://jamalmusiala.atabook.org">ata</a> <a href="https://jamalmusialaa.straw.page">straw</a></p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=jude5bellingham&color=9c5696&label=deers"/> </p>
@@ -12,7 +12,11 @@
   </mrow>
 </math></math-renderer>
 </summary>
-<p align="center">$${\textsf{\color{#c7d9ca} im a very sensitive person(or simply mentally ill) so be careful when you make fun of my interests}}$$</p>
-<p align="center">$${\textsf{\color{#c7d9ca} i can interact with everyone, but -13yo iwec, be respectul and dont have shitty behavior towards other people, basic dni criteria(racist, ableist, homophobic, transphobic, etc)}}$$</p>
-<p align="center">text3</p>
+<p align="auto">im a very sensitive person(or simply mentally ill) so be careful when you make fun of my interests</p>
+<p align="auto">i can interact with everyone, but -13yo iwec, be respectul and dont have shitty behavior towards other people, basic dni criteria(racist, ableist, homophobic, transphobic, etc)</p>
+<p align="auto">if you want to sit with me, feel free to do so if we have talken atleast once! or we have same interests!</p>
 </details>
+
+<img align="center" src="https://files.catbox.moe/a7u7ev.gif" height="50"/>
+<img align="center" src="https://64.media.tumblr.com/c38bfd6b51de7c6876e0c4e7bc9ea0b5/5324c0bf21f049b3-8d/s250x400/67ba4cdea1f148de5cb038cdf76e887b1eddf400.gif" height="50"/>
+<img src="https://64.media.tumblr.com/ae8de84d305737b5869a061765f5f4f4/e69ec36bfe9d1027-a9/s100x200/755340139f79f0b70e67691b35181f13bd7904a1.gif"/>
