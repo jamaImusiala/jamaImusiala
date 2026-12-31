@@ -17,6 +17,11 @@
 <p align="auto">if you want to sit with me, feel free to do so if we have talken atleast once! or we have same interests!</p>
 </details>
 
+<p align="center">
 <img align="center" src="https://files.catbox.moe/a7u7ev.gif" height="50"/>
 <img align="center" src="https://64.media.tumblr.com/c38bfd6b51de7c6876e0c4e7bc9ea0b5/5324c0bf21f049b3-8d/s250x400/67ba4cdea1f148de5cb038cdf76e887b1eddf400.gif" height="50"/>
 <img src="https://64.media.tumblr.com/ae8de84d305737b5869a061765f5f4f4/e69ec36bfe9d1027-a9/s100x200/755340139f79f0b70e67691b35181f13bd7904a1.gif"/>
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31xa34svsehuebvrh66a6y6esupi&cover_image=true&theme=novatorem&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=true&bar_color=9c5696&bar_color_cover=false">
+  </a>
+</p>
